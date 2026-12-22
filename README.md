@@ -2,18 +2,34 @@
 
 # Faris Basha TM
 
-**Software Engineer · Open Source Contributor**
+**Software engineer · I build open-source developer tools**
 
-Contributing to developer tools, frameworks and infrastructure used by millions of developers
+Creator of [rewrite-anything](https://github.com/farisbasha/rewrite-anything): rewrite any app into a new stack, and prove nothing changed
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-farisbasha-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/farisbasha)
+[![X](https://img.shields.io/badge/X-@BashaFarisTM-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/BashaFarisTM)
+[![dev.to](https://img.shields.io/badge/dev.to-farisbasha-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/farisbasha)
 [![Merged PRs](https://img.shields.io/badge/all%20merged%20PRs-view-2ea44f?style=flat-square&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Afarisbasha+is%3Amerged+-user%3Afarisbasha)
 
 </div>
 
 ---
 
-### Open source
+### My projects
+
+| Project | What it does | |
+|---|---|---|
+| [**rewrite-anything**](https://github.com/farisbasha/rewrite-anything) | Your coding agent migrates an app to a new stack; scripts compare old and new and decide when a step is done | ![stars](https://img.shields.io/github/stars/farisbasha/rewrite-anything?style=flat-square&label=%E2%98%85&color=555) |
+| [**expo-dynamic-app-icon**](https://github.com/farisbasha/expo-dynamic-app-icon) | Change the app icon at runtime in Expo and React Native, on iOS and Android | ![stars](https://img.shields.io/github/stars/farisbasha/expo-dynamic-app-icon?style=flat-square&label=%E2%98%85&color=555) |
+| [**pacegate**](https://github.com/farisbasha/pacegate) | Claude Code budgets and a usage dashboard for teams, self-hosted | ![stars](https://img.shields.io/github/stars/farisbasha/pacegate?style=flat-square&label=%E2%98%85&color=555) |
+| [**react-native-push-doctor**](https://github.com/farisbasha/react-native-push-doctor) | Find and fix why push notifications don't arrive on a phone | ![stars](https://img.shields.io/github/stars/farisbasha/react-native-push-doctor?style=flat-square&label=%E2%98%85&color=555) |
+| [**react-native-bg-timer-plus**](https://github.com/farisbasha/react-native-bg-timer-plus) | Maintained drop-in replacement for react-native-background-timer | ![stars](https://img.shields.io/github/stars/farisbasha/react-native-bg-timer-plus?style=flat-square&label=%E2%98%85&color=555) |
+| [**agentlapse**](https://github.com/farisbasha/agentlapse) | A timelapse video of coding agents building your repo | ![stars](https://img.shields.io/github/stars/farisbasha/agentlapse?style=flat-square&label=%E2%98%85&color=555) |
+| [**godot-haptics-pro**](https://github.com/farisbasha/godot-haptics-pro) | One haptics API for Godot: iOS, Android, web and gamepads | ![stars](https://img.shields.io/github/stars/farisbasha/godot-haptics-pro?style=flat-square&label=%E2%98%85&color=555) |
+
+---
+
+### Open source contributions
 
 <!--OSS-COUNT--><a href="https://github.com/pulls?q=is%3Apr+author%3Afarisbasha+is%3Amerged+-user%3Afarisbasha"><img src="https://img.shields.io/badge/merged%20pull%20requests-655%2B-2ea44f?style=for-the-badge&logo=github" alt="655+ merged pull requests"/></a><!--/OSS-COUNT-->
 
@@ -134,5 +150,3 @@ Full-stack engineer working across web (React, Next.js, Laravel), mobile (Flutte
 </p>
 
 <img src="https://streak-stats.demolab.com/?user=farisbasha&hide_border=true&theme=github-dark-blue" alt="GitHub streak" />
-
----
