@@ -2,7 +2,7 @@
 
 # Faris Basha TM
 
-**Software engineer · I build open-source developer tools**
+**Software engineer · I build open-source engineering tools**
 
 Creator of [rewrite-anything](https://github.com/farisbasha/rewrite-anything): rewrite any app into a new stack, and prove nothing changed
 
