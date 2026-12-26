@@ -4,8 +4,6 @@
 
 **Software engineer · I build open-source engineering tools**
 
-Creator of [rewrite-anything](https://github.com/farisbasha/rewrite-anything): rewrite any app into a new stack, and prove nothing changed
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-farisbasha-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/farisbasha)
 [![X](https://img.shields.io/badge/X-@BashaFarisTM-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/BashaFarisTM)
 [![dev.to](https://img.shields.io/badge/dev.to-farisbasha-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/farisbasha)
@@ -19,11 +17,11 @@ Creator of [rewrite-anything](https://github.com/farisbasha/rewrite-anything): r
 
 | Project | What it does | |
 |---|---|---|
-| [**rewrite-anything**](https://github.com/farisbasha/rewrite-anything) | Your coding agent migrates an app to a new stack; scripts compare old and new and decide when a step is done | ![npm downloads](https://img.shields.io/npm/dw/rewrite-anything?style=flat-square&label=npm&color=555) |
 | [**expo-dynamic-app-icon**](https://github.com/farisbasha/expo-dynamic-app-icon) | Change the app icon at runtime in Expo and React Native, on iOS and Android | ![npm downloads](https://img.shields.io/npm/dw/@howincodes/expo-dynamic-app-icon?style=flat-square&label=npm&color=555) |
 | [**pacegate**](https://github.com/farisbasha/pacegate) | Claude Code budgets and a usage dashboard for teams, self-hosted | ![stars](https://img.shields.io/github/stars/farisbasha/pacegate?style=flat-square&label=%E2%98%85&color=555) |
 | [**react-native-push-doctor**](https://github.com/farisbasha/react-native-push-doctor) | Find and fix why push notifications don't arrive on a phone | |
 | [**react-native-bg-timer-plus**](https://github.com/farisbasha/react-native-bg-timer-plus) | Maintained drop-in replacement for react-native-background-timer | |
+| [**rewrite-anything**](https://github.com/farisbasha/rewrite-anything) | Migrate an app to a new stack and compare the result with the original | ![npm downloads](https://img.shields.io/npm/dw/rewrite-anything?style=flat-square&label=npm&color=555) |
 | [**agentlapse**](https://github.com/farisbasha/agentlapse) | A timelapse video of coding agents building your repo | |
 | [**godot-haptics-pro**](https://github.com/farisbasha/godot-haptics-pro) | One haptics API for Godot: iOS, Android, web and gamepads | |
 
