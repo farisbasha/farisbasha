@@ -31,94 +31,16 @@
 
 <!--OSS-COUNT--><a href="https://github.com/pulls?q=is%3Apr+author%3Afarisbasha+is%3Amerged+-user%3Afarisbasha"><img src="https://img.shields.io/badge/merged%20pull%20requests-725%2B-2ea44f?style=for-the-badge&logo=github" alt="725+ merged pull requests"/></a><!--/OSS-COUNT-->
 
-**Companies**
+Some of the places my code got merged:
 
-<table>
-<tr>
-<td align="center" width="16%"><a href="https://github.com/google/comprehensive-rust/pull/3347"><img src="https://github.com/google.png?size=96" width="48" height="48" alt="Google"/><br/><sub><b>Google</b></sub></a><br/><sub>Comprehensive Rust</sub></td>
-<td align="center" width="16%"><a href="https://github.com/meta/lexical/pull/9937"><img src="https://github.com/meta.png?size=96" width="48" height="48" alt="Meta"/><br/><sub><b>Meta</b></sub></a><br/><sub>Lexical</sub></td>
-<td align="center" width="16%"><a href="https://github.com/microsoft/playwright/pull/44166"><img src="https://github.com/microsoft.png?size=96" width="48" height="48" alt="Microsoft"/><br/><sub><b>Microsoft</b></sub></a><br/><sub>Playwright</sub></td>
-<td align="center" width="16%"><a href="https://github.com/apple/swift-async-algorithms/pull/469"><img src="https://github.com/apple.png?size=96" width="48" height="48" alt="Apple"/><br/><sub><b>Apple</b></sub></a><br/><sub>Swift Async Algorithms</sub></td>
-<td align="center" width="16%"><a href="https://github.com/NVIDIA/cccl/pull/12674"><img src="https://github.com/NVIDIA.png?size=96" width="48" height="48" alt="NVIDIA"/><br/><sub><b>NVIDIA</b></sub></a><br/><sub>CCCL</sub></td>
-<td align="center" width="16%"><a href="https://github.com/cloudflare/cloudflare-docs/pull/35315"><img src="https://github.com/cloudflare.png?size=96" width="48" height="48" alt="Cloudflare"/><br/><sub><b>Cloudflare</b></sub></a><br/><sub>Cloudflare Docs</sub></td>
-</tr>
-<tr>
-<td align="center" width="16%"><a href="https://github.com/adobe/react-spectrum/pull/10982"><img src="https://github.com/adobe.png?size=96" width="48" height="48" alt="Adobe"/><br/><sub><b>Adobe</b></sub></a><br/><sub>React Spectrum</sub></td>
-<td align="center" width="16%"><a href="https://github.com/aws/aws-sdk-go-v2/pull/3650"><img src="https://github.com/aws.png?size=96" width="48" height="48" alt="AWS"/><br/><sub><b>AWS</b></sub></a><br/><sub>AWS SDK for Go</sub></td>
-<td align="center" width="16%"><a href="https://github.com/Netflix/metaflow/pull/3441"><img src="https://github.com/Netflix.png?size=96" width="48" height="48" alt="Netflix"/><br/><sub><b>Netflix</b></sub></a><br/><sub>Metaflow</sub></td>
-<td align="center" width="16%"><a href="https://github.com/alibaba/arthas/pull/3295"><img src="https://github.com/alibaba.png?size=96" width="48" height="48" alt="Alibaba"/><br/><sub><b>Alibaba</b></sub></a><br/><sub>Arthas</sub></td>
-<td align="center" width="16%"><a href="https://github.com/Tencent/MMKV/pull/1714"><img src="https://github.com/Tencent.png?size=96" width="48" height="48" alt="Tencent"/><br/><sub><b>Tencent</b></sub></a><br/><sub>MMKV</sub></td>
-<td align="center" width="16%"><a href="https://github.com/huggingface/sentence-transformers/pull/4403"><img src="https://github.com/huggingface.png?size=96" width="48" height="48" alt="Hugging Face"/><br/><sub><b>Hugging Face</b></sub></a><br/><sub>Sentence Transformers</sub></td>
-</tr>
-<tr>
-<td align="center" width="16%"><a href="https://github.com/mozilla/uniffi-rs/pull/3077"><img src="https://github.com/mozilla.png?size=96" width="48" height="48" alt="Mozilla"/><br/><sub><b>Mozilla</b></sub></a><br/><sub>UniFFI</sub></td>
-<td align="center" width="16%"><a href="https://github.com/JetBrains/intellij-platform-plugin-template/pull/602"><img src="https://github.com/JetBrains.png?size=96" width="48" height="48" alt="JetBrains"/><br/><sub><b>JetBrains</b></sub></a><br/><sub>IntelliJ Platform</sub></td>
-<td align="center" width="16%"><a href="https://github.com/apache/kafka/pull/24271"><img src="https://github.com/apache.png?size=96" width="48" height="48" alt="Apache"/><br/><sub><b>Apache</b></sub></a><br/><sub>Kafka</sub></td>
-<td align="center" width="16%"><a href="https://github.com/docker/cli/pull/7531"><img src="https://github.com/docker.png?size=96" width="48" height="48" alt="Docker"/><br/><sub><b>Docker</b></sub></a><br/><sub>Docker CLI</sub></td>
-<td align="center" width="16%"><a href="https://github.com/kubernetes/website/pull/59208"><img src="https://github.com/kubernetes.png?size=96" width="48" height="48" alt="Kubernetes"/><br/><sub><b>Kubernetes</b></sub></a><br/><sub>Kubernetes</sub></td>
-<td align="center" width="16%"><a href="https://github.com/vercel/turborepo/pull/15041"><img src="https://github.com/vercel.png?size=96" width="48" height="48" alt="Vercel"/><br/><sub><b>Vercel</b></sub></a><br/><sub>Turborepo</sub></td>
-</tr>
-<tr>
-<td align="center" width="16%"><a href="https://github.com/github/opensource.guide/pull/3768"><img src="https://github.com/github.png?size=96" width="48" height="48" alt="GitHub"/><br/><sub><b>GitHub</b></sub></a><br/><sub>Open Source Guides</sub></td>
-<td align="center" width="16%"><a href="https://github.com/Shopify/packwerk/pull/485"><img src="https://github.com/Shopify.png?size=96" width="48" height="48" alt="Shopify"/><br/><sub><b>Shopify</b></sub></a><br/><sub>Packwerk</sub></td>
-<td align="center" width="16%"><a href="https://github.com/spotify/ratatool/pull/941"><img src="https://github.com/spotify.png?size=96" width="48" height="48" alt="Spotify"/><br/><sub><b>Spotify</b></sub></a><br/><sub>Ratatool</sub></td>
-<td align="center" width="16%"><a href="https://github.com/intel/libvpl/pull/199"><img src="https://github.com/intel.png?size=96" width="48" height="48" alt="Intel"/><br/><sub><b>Intel</b></sub></a><br/><sub>libvpl</sub></td>
-<td align="center" width="16%"><a href="https://github.com/Samsung/CredSweeper/pull/1018"><img src="https://github.com/Samsung.png?size=96" width="48" height="48" alt="Samsung"/><br/><sub><b>Samsung</b></sub></a><br/><sub>CredSweeper</sub></td>
-<td align="center" width="16%"><a href="https://github.com/bytedance/xgplayer/pull/1976"><img src="https://github.com/bytedance.png?size=96" width="48" height="48" alt="ByteDance"/><br/><sub><b>ByteDance</b></sub></a><br/><sub>xgplayer</sub></td>
-</tr>
-</table>
-
-**Frameworks and tools**
-
-<table>
-<tr>
-<td align="center" width="16%"><a href="https://github.com/nodejs/node/pull/67569"><img src="https://github.com/nodejs.png?size=96" width="48" height="48" alt="Node.js"/><br/><sub><b>Node.js</b></sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/python/cpython/pull/162202"><img src="https://github.com/python.png?size=96" width="48" height="48" alt="Python"/><br/><sub><b>Python</b></sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/rails/rails/pull/60188"><img src="https://github.com/rails.png?size=96" width="48" height="48" alt="Ruby on Rails"/><br/><sub><b>Ruby on Rails</b></sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/django/django/pull/22308"><img src="https://github.com/django.png?size=96" width="48" height="48" alt="Django"/><br/><sub><b>Django</b></sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/spring-projects/spring-boot/pull/52820"><img src="https://github.com/spring-projects.png?size=96" width="48" height="48" alt="Spring Boot"/><br/><sub><b>Spring Boot</b></sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/php/php-src/pull/25547"><img src="https://github.com/php.png?size=96" width="48" height="48" alt="PHP"/><br/><sub><b>PHP</b></sub></a></td>
-</tr>
-<tr>
-<td align="center" width="16%"><a href="https://github.com/tailwindlabs/tailwindcss/pull/20805"><img src="https://github.com/tailwindlabs.png?size=96" width="48" height="48" alt="Tailwind CSS"/><br/><sub><b>Tailwind CSS</b></sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/electron/electron/pull/56095"><img src="https://github.com/electron.png?size=96" width="48" height="48" alt="Electron"/><br/><sub><b>Electron</b></sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/tauri-apps/tauri/pull/16559"><img src="https://github.com/tauri-apps.png?size=96" width="48" height="48" alt="Tauri"/><br/><sub><b>Tauri</b></sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/expo/expo/pull/54490"><img src="https://github.com/expo.png?size=96" width="48" height="48" alt="Expo"/><br/><sub><b>Expo</b></sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/nestjs/nest/pull/18528"><img src="https://github.com/nestjs.png?size=96" width="48" height="48" alt="NestJS"/><br/><sub><b>NestJS</b></sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/reduxjs/redux/pull/4968"><img src="https://github.com/reduxjs.png?size=96" width="48" height="48" alt="Redux"/><br/><sub><b>Redux</b></sub></a></td>
-</tr>
-<tr>
-<td align="center" width="16%"><a href="https://github.com/jestjs/jest/pull/16778"><img src="https://github.com/jestjs.png?size=96" width="48" height="48" alt="Jest"/><br/><sub><b>Jest</b></sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/puppeteer/puppeteer/pull/15954"><img src="https://github.com/puppeteer.png?size=96" width="48" height="48" alt="Puppeteer"/><br/><sub><b>Puppeteer</b></sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/axios/axios/pull/11458"><img src="https://github.com/axios.png?size=96" width="48" height="48" alt="Axios"/><br/><sub><b>Axios</b></sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/prettier/prettier/pull/20538"><img src="https://github.com/prettier.png?size=96" width="48" height="48" alt="Prettier"/><br/><sub><b>Prettier</b></sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/numpy/numpy/pull/33380"><img src="https://github.com/numpy.png?size=96" width="48" height="48" alt="NumPy"/><br/><sub><b>NumPy</b></sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/symfony/symfony/pull/68986"><img src="https://github.com/symfony.png?size=96" width="48" height="48" alt="Symfony"/><br/><sub><b>Symfony</b></sub></a></td>
-</tr>
-</table>
+<a href="https://github.com/pulls?q=is%3Apr+author%3Afarisbasha+is%3Amerged+-user%3Afarisbasha">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/oss-wall-dark.svg">
+<img src="assets/oss-wall-light.svg" width="880" alt="Google, Node.js, NVIDIA, Tailwind CSS, Meta, Python, Cloudflare, Electron, Microsoft, Rails, Adobe, Expo, AWS, Jest, Netflix, Tauri, Hugging Face, Django, Docker, NumPy, Intel, Apple, NestJS, Kubernetes, Spring Boot, GitHub, Puppeteer, Tencent, Redux, Mozilla, PHP, Vercel, Axios, Alibaba, Prettier, JetBrains, Symfony, Apache, Shopify, Spotify, Samsung, ByteDance">
+</picture>
+</a>
 
 <sub><a href="https://github.com/pulls?q=is%3Apr+author%3Afarisbasha+is%3Amerged+-user%3Afarisbasha">View all contributions →</a> · count updates daily</sub>
-
-
-**Organizations I've contributed to**
-
-<p>
-<img src="https://github.com/microsoft.png?size=80" width="36" height="36" title="Microsoft" alt="Microsoft"/>
-<img src="https://github.com/google.png?size=80" width="36" height="36" title="Google" alt="Google"/>
-<img src="https://github.com/meta.png?size=80" width="36" height="36" title="Meta" alt="Meta"/>
-<img src="https://github.com/adobe.png?size=80" width="36" height="36" title="Adobe" alt="Adobe"/>
-<img src="https://github.com/alibaba.png?size=80" width="36" height="36" title="Alibaba" alt="Alibaba"/>
-<img src="https://github.com/huggingface.png?size=80" width="36" height="36" title="Hugging Face" alt="Hugging Face"/>
-<img src="https://github.com/apache.png?size=80" width="36" height="36" title="Apache" alt="Apache"/>
-<img src="https://github.com/cncf.png?size=80" width="36" height="36" title="CNCF" alt="CNCF"/>
-<img src="https://github.com/ossf.png?size=80" width="36" height="36" title="OpenSSF" alt="OpenSSF"/>
-<img src="https://github.com/mozilla.png?size=80" width="36" height="36" title="Mozilla" alt="Mozilla"/>
-<img src="https://github.com/cloudflare.png?size=80" width="36" height="36" title="Cloudflare" alt="Cloudflare"/>
-<img src="https://github.com/nvidia.png?size=80" width="36" height="36" title="NVIDIA" alt="NVIDIA"/>
-<img src="https://github.com/aws.png?size=80" width="36" height="36" title="AWS" alt="AWS"/>
-<img src="https://github.com/Tencent.png?size=80" width="36" height="36" title="Tencent" alt="Tencent"/>
-<img src="https://github.com/JetBrains.png?size=80" width="36" height="36" title="JetBrains" alt="JetBrains"/>
-</p>
 
 ---
 
