@@ -31,6 +31,8 @@
 
 <!--OSS-COUNT--><a href="https://github.com/pulls?q=is%3Apr+author%3Afarisbasha+is%3Amerged+-user%3Afarisbasha"><img src="https://img.shields.io/badge/merged%20pull%20requests-725%2B-2ea44f?style=for-the-badge&logo=github" alt="725+ merged pull requests"/></a><!--/OSS-COUNT-->
 
+**Companies**
+
 <table>
 <tr>
 <td align="center" width="16%"><a href="https://github.com/google/comprehensive-rust/pull/3347"><img src="https://github.com/google.png?size=96" width="48" height="48" alt="Google"/><br/><sub><b>Google</b></sub></a><br/><sub>Comprehensive Rust</sub></td>
@@ -63,6 +65,35 @@
 <td align="center" width="16%"><a href="https://github.com/intel/libvpl/pull/199"><img src="https://github.com/intel.png?size=96" width="48" height="48" alt="Intel"/><br/><sub><b>Intel</b></sub></a><br/><sub>libvpl</sub></td>
 <td align="center" width="16%"><a href="https://github.com/Samsung/CredSweeper/pull/1018"><img src="https://github.com/Samsung.png?size=96" width="48" height="48" alt="Samsung"/><br/><sub><b>Samsung</b></sub></a><br/><sub>CredSweeper</sub></td>
 <td align="center" width="16%"><a href="https://github.com/bytedance/xgplayer/pull/1976"><img src="https://github.com/bytedance.png?size=96" width="48" height="48" alt="ByteDance"/><br/><sub><b>ByteDance</b></sub></a><br/><sub>xgplayer</sub></td>
+</tr>
+</table>
+
+**Frameworks and tools**
+
+<table>
+<tr>
+<td align="center" width="16%"><a href="https://github.com/nodejs/node/pull/67569"><img src="https://github.com/nodejs.png?size=96" width="48" height="48" alt="Node.js"/><br/><sub><b>Node.js</b></sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/python/cpython/pull/162202"><img src="https://github.com/python.png?size=96" width="48" height="48" alt="Python"/><br/><sub><b>Python</b></sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/rails/rails/pull/60188"><img src="https://github.com/rails.png?size=96" width="48" height="48" alt="Ruby on Rails"/><br/><sub><b>Ruby on Rails</b></sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/django/django/pull/22308"><img src="https://github.com/django.png?size=96" width="48" height="48" alt="Django"/><br/><sub><b>Django</b></sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/spring-projects/spring-boot/pull/52820"><img src="https://github.com/spring-projects.png?size=96" width="48" height="48" alt="Spring Boot"/><br/><sub><b>Spring Boot</b></sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/php/php-src/pull/25547"><img src="https://github.com/php.png?size=96" width="48" height="48" alt="PHP"/><br/><sub><b>PHP</b></sub></a></td>
+</tr>
+<tr>
+<td align="center" width="16%"><a href="https://github.com/tailwindlabs/tailwindcss/pull/20805"><img src="https://github.com/tailwindlabs.png?size=96" width="48" height="48" alt="Tailwind CSS"/><br/><sub><b>Tailwind CSS</b></sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/electron/electron/pull/56095"><img src="https://github.com/electron.png?size=96" width="48" height="48" alt="Electron"/><br/><sub><b>Electron</b></sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/tauri-apps/tauri/pull/16559"><img src="https://github.com/tauri-apps.png?size=96" width="48" height="48" alt="Tauri"/><br/><sub><b>Tauri</b></sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/expo/expo/pull/54490"><img src="https://github.com/expo.png?size=96" width="48" height="48" alt="Expo"/><br/><sub><b>Expo</b></sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/nestjs/nest/pull/18528"><img src="https://github.com/nestjs.png?size=96" width="48" height="48" alt="NestJS"/><br/><sub><b>NestJS</b></sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/reduxjs/redux/pull/4968"><img src="https://github.com/reduxjs.png?size=96" width="48" height="48" alt="Redux"/><br/><sub><b>Redux</b></sub></a></td>
+</tr>
+<tr>
+<td align="center" width="16%"><a href="https://github.com/jestjs/jest/pull/16778"><img src="https://github.com/jestjs.png?size=96" width="48" height="48" alt="Jest"/><br/><sub><b>Jest</b></sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/puppeteer/puppeteer/pull/15954"><img src="https://github.com/puppeteer.png?size=96" width="48" height="48" alt="Puppeteer"/><br/><sub><b>Puppeteer</b></sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/axios/axios/pull/11458"><img src="https://github.com/axios.png?size=96" width="48" height="48" alt="Axios"/><br/><sub><b>Axios</b></sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/prettier/prettier/pull/20538"><img src="https://github.com/prettier.png?size=96" width="48" height="48" alt="Prettier"/><br/><sub><b>Prettier</b></sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/numpy/numpy/pull/33380"><img src="https://github.com/numpy.png?size=96" width="48" height="48" alt="NumPy"/><br/><sub><b>NumPy</b></sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/symfony/symfony/pull/68986"><img src="https://github.com/symfony.png?size=96" width="48" height="48" alt="Symfony"/><br/><sub><b>Symfony</b></sub></a></td>
 </tr>
 </table>
 
