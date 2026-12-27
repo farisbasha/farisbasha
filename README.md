@@ -35,8 +35,8 @@ Some of the places my code got merged:
 
 <a href="https://github.com/pulls?q=is%3Apr+author%3Afarisbasha+is%3Amerged+-user%3Afarisbasha">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/oss-wall-dark.svg">
-<img src="assets/oss-wall-light.svg" width="880" alt="Google, Node.js, NVIDIA, Tailwind CSS, Meta, Python, Cloudflare, Electron, Microsoft, Rails, Adobe, Expo, AWS, Jest, Netflix, Tauri, Hugging Face, Django, Docker, NumPy, Intel, Apple, NestJS, Kubernetes, Spring Boot, GitHub, Puppeteer, Tencent, Redux, Mozilla, PHP, Vercel, Axios, Alibaba, Prettier, JetBrains, Symfony, Apache, Shopify, Spotify, Samsung, ByteDance">
+<source media="(prefers-color-scheme: dark)" srcset="assets/oss-card-dark.svg">
+<img src="assets/oss-card-light.svg" width="880" alt="Google, Node.js, NVIDIA, Tailwind CSS, Meta, Python, Cloudflare, Electron, Microsoft, Rails, Adobe, Expo, AWS, Jest, Netflix, Tauri, Hugging Face, Django, Docker, NumPy, Intel, Apple, NestJS, Kubernetes, Spring Boot, GitHub, Puppeteer, Tencent, Redux, Mozilla, PHP, Vercel, Axios, Alibaba, Prettier, JetBrains, Symfony, Apache, Shopify, Spotify, Samsung, ByteDance">
 </picture>
 </a>
 
