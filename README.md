@@ -29,7 +29,7 @@
 
 ### Open source contributions
 
-<!--OSS-COUNT--><a href="https://github.com/pulls?q=is%3Apr+author%3Afarisbasha+is%3Amerged+-user%3Afarisbasha"><img src="https://img.shields.io/badge/merged%20pull%20requests-725%2B-2ea44f?style=for-the-badge&logo=github" alt="725+ merged pull requests"/></a><!--/OSS-COUNT-->
+<!--OSS-COUNT--><a href="https://github.com/pulls?q=is%3Apr+author%3Afarisbasha+is%3Amerged+-user%3Afarisbasha"><img src="https://img.shields.io/badge/merged%20pull%20requests-730%2B-2ea44f?style=for-the-badge&logo=github" alt="730+ merged pull requests"/></a><!--/OSS-COUNT-->
 
 Some of the places my code got merged:
 
